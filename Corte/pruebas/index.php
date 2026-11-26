@@ -44,7 +44,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit('Ocurrió un error al insertar las lecturas.');
     }
 
-    header('Location: index.html', true, 303);
+    header('Location: index.php', true, 303);
     exit;
 }
 ?>
